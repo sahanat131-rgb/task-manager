@@ -1,5 +1,5 @@
 # Task Manager
-![Task Manager screenshot](screenshot.png)
+![Task Manager screenshot](Screenshot.png)
 
 A full-stack task management app: create, update, filter and delete tasks.
 React front end, Node/Express REST API, MongoDB Atlas database.
