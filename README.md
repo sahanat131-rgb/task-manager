@@ -42,6 +42,12 @@ React front end, Node/Express REST API, MongoDB Atlas database.
    npm install
    npm run dev
    ```
+## Tests
+```bash
+cd server
+npm test
+```
+Tests run against a separate `taskmanager_test` database, so real data is never touched.   
 4. Open http://localhost:5173
 
 ## Design decisions
