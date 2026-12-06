@@ -4,7 +4,9 @@
 A full-stack task management app: create, update, filter and delete tasks.
 React front end, Node/Express REST API, MongoDB Atlas database.
 
-**Live demo:** _coming soon_
+**Live demo:** https://task-manager-v4wp.vercel.app
+
+_The API runs on a free tier and may take ~50 seconds to wake up on the first request._
 
 ## Tech stack
 - **Client:** React (Vite), fetch API
